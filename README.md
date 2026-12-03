@@ -1,129 +1,156 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Hey%20There%20👋%20I'm%20Harsh&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Crafting%20AI%20%2B%20Full%20Stack%20Magic%20✨&descAlignY=55&descSize=20"/>
+<img width="100%" alt="Harsh Sharma - AI Engineering and Full Stack Development" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:5B21B6,100:DB2777&height=230&section=header&text=Harsh%20Sharma&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineering%20%C2%B7%20Full%20Stack%20Development&descSize=18&descAlignY=57&animation=fadeIn"/>
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:connect.harsh.online@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/harshsharma-win">
-  <img src="https://img.shields.io/badge/GitHub-%23100000.svg?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img alt="AI Engineering Student, Full Stack Developer, Machine Learning Enthusiast" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=480&lines=AI+Engineering+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Turning+ideas+into+real+products"/>
+
+<br/>
+
+<a href="https://github.com/harshsharma-win"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="mailto:connect.harsh.online@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-DB2777?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<!-- Add your LinkedIn username, then remove these comment markers
+<a href="https://linkedin.com/in/YOUR-LINKEDIN"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"/></a>
+-->
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=harshsharma-win&label=VIEWS&color=5B21B6&style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=650&lines=AI+Engineering+Student+%F0%9F%A7%A0;Full+Stack+Developer+%F0%9F%92%BB;Machine+Learning+Enthusiast+%F0%9F%A4%96;Building+Cool+Stuff+With+Code+%F0%9F%9A%80"/>
+<a href="#about"><kbd>&nbsp;About&nbsp;</kbd></a>&nbsp;
+<a href="#tech-stack"><kbd>&nbsp;Tech Stack&nbsp;</kbd></a>&nbsp;
+<a href="#analytics"><kbd>&nbsp;Analytics&nbsp;</kbd></a>&nbsp;
+<a href="#connect"><kbd>&nbsp;Connect&nbsp;</kbd></a>
 
+</div>
+
+---
+
+## About
+
+I'm a **B.Tech Artificial Intelligence Engineering** student from **India** 🇮🇳 and a full stack developer who loves shipping real products. My goal is to build things that are both **smart** and **beautiful**.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🧠 AI & Data
+Deep diving into Machine Learning and Data Science.
+
+</td>
+<td width="33%" valign="top">
+
+### 💻 Full Stack
+Building web apps from interface to database.
+
+</td>
+<td width="33%" valign="top">
+
+### 📊 Dashboards
+Making data clear, useful and good looking.
+
+</td>
+</tr>
+</table>
+
+```mermaid
+flowchart LR
+    A[💻 Full Stack] --> B[🧠 Machine Learning]
+    B --> C[☁️ Cloud]
+    C --> D[🚀 Advanced AI Systems]
+```
+
+---
+
+## Tech Stack
+
+<details open>
+<summary><b>Languages</b></summary>
 <br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,py,java,html,css&theme=dark"/>
+    <img alt="JavaScript, Python, Java, HTML, CSS" src="https://skillicons.dev/icons?i=js,py,java,html,css&theme=light"/>
+  </picture>
+</p>
+</details>
 
-![Profile Views](https://komarev.com/ghpvc/?username=harshsharma-win&label=PROFILE%20VIEWS&color=8A2BE2&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/harshsharma-win?label=FOLLOWERS&style=for-the-badge&color=8A2BE2)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%"/>
-
-## 🔮 About Me
-
-<img align="right" width="330" src="https://raw.githubusercontent.com/DenverCoder1/DenverCoder1/main/github-metrics.svg" alt="" />
-
-- 🎓 **B.Tech** in Artificial Intelligence Engineering
-- ⚡ Full Stack Developer who loves shipping real products
-- 🧠 Deep diving into Machine Learning & Data Science
-- 📊 Building dashboards that actually look good
-- 🌩️ Currently exploring Cloud & advanced AI systems
-- 🎯 Goal: build things that are both smart *and* beautiful
-- 💜 India 🇮🇳
-
-<br clear="right"/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%"/>
-
-## ⚙️ Tech Arsenal
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
+<details open>
+<summary><b>Frontend & Design</b></summary>
 <br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,figma&theme=dark"/>
+    <img alt="React, Next.js, Tailwind CSS, Bootstrap, Figma" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,figma&theme=light"/>
+  </picture>
+</p>
+</details>
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-
+<details>
+<summary><b>Backend & Databases</b></summary>
 <br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"/>
+    <img alt="Node.js, Express, MongoDB, MySQL" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=light"/>
+  </picture>
+</p>
+</details>
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-
+<details>
+<summary><b>Tools</b></summary>
 <br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
+    <img alt="Git, GitHub, VS Code, Linux" src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=light"/>
+  </picture>
+</p>
+</details>
 
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+---
 
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%"/>
-
-## 📈 GitHub Stats
-
-<div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=harshsharma-win&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=8A2BE2&icon_color=ff6ec4&count_private=true&include_all_commits=true"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshsharma-win&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=8A2BE2"/>
-</div>
-
-<div align="center">
-<img width="70%" src="https://streak-stats.demolab.com?user=harshsharma-win&theme=radical&hide_border=true&background=0D1117&ring=8A2BE2&fire=ff6ec4&currStreakLabel=8A2BE2"/>
-</div>
-
-<div align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshsharma-win&theme=react-dark&hide_border=true&bg_color=0D1117&color=8A2BE2&line=ff6ec4&point=ffffff"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%"/>
-
-## 🏆 Trophy Case
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=harshsharma-win&theme=radical&no-frame=true&no-bg=false&margin-w=8&row=1&column=7"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%"/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/harshsharma-win/harshsharma-win/output/github-contribution-grid-snake-dark.svg"/>
-
-<sub>💡 To generate this, add the <a href="https://github.com/Platane/snk">snk GitHub Action</a> to your profile repo — I've added the workflow note below.</sub>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%"/>
+## Analytics
 
 <div align="center">
 
-## 🤝 Let's Connect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg"/>
+  <img width="98%" alt="GitHub profile summary" src="./profile-summary-card-output/github/0-profile-details.svg"/>
+</picture>
 
-<a href="https://github.com/harshsharma-win"><img src="https://img.shields.io/badge/-Follow%20on%20GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="mailto:connect.harsh.online@gmail.com"><img src="https://img.shields.io/badge/-Say%20Hi-ff6ec4?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/-Let's%20Network-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg"/>
+  <img width="49%" alt="GitHub statistics" src="./profile-summary-card-output/github/3-stats.svg"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
+  <img width="49%" alt="Top languages by repository" src="./profile-summary-card-output/github/1-repos-per-language.svg"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=harshsharma-win&theme=github-dark-blue&hide_border=true"/>
+  <img width="70%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=harshsharma-win&theme=default&hide_border=true"/>
+</picture>
 
 <br/><br/>
 
-### ⭐ If you like what you see, drop a star on my repos!
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshsharma-win/harshsharma-win/output/github-contribution-grid-snake-dark.svg"/>
+  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/harshsharma-win/harshsharma-win/output/github-contribution-grid-snake.svg"/>
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer"/>
+</div>
+
+---
+
+## Connect
+
+<div align="center">
+
+**Have an idea, a project or an opportunity? Let's talk.**
+
+<a href="mailto:connect.harsh.online@gmail.com"><img alt="Send me an email" src="https://img.shields.io/badge/Send%20me%20an%20email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/harshsharma-win?tab=repositories"><img alt="Explore my repositories" src="https://img.shields.io/badge/Explore%20my%20repos-DB2777?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:5B21B6,100:DB2777&height=110&section=footer"/>
 
 </div>
